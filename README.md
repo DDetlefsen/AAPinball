@@ -39,7 +39,7 @@ for example `C:\Visual Pinball\Tables\`:
 | `AprilAire-{{date}}.vbs` | the table's script: all the rules |
 
 Keep the two files **side by side with the same name**. When VPX opens `IAQ_Pinball.vpx`, it
-finds `IAQ_Pinball.vbs` next to it and uses that script, so you always run the latest rules
+finds `AprilAire-{{date}}.vbs` next to it and uses that script, so you always run the latest rules
 from this repo.
 
 ## 3. Play
