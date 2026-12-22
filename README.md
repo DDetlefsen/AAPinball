@@ -47,7 +47,7 @@ for example `C:\Visual Pinball\Tables\AprilAire\`:
   The script log says why, on a line starting with `INFO PANEL:`.
 - Copy the **whole folder**, not just the `.vpx`. Importing only the table (for example on iPad)
   also gives you the classic panel.
-- `Poppins-Bold.ttf` in this repository is the source font. The table already has it built in, so you
+- `images/Poppins-Bold.ttf` in this repository is the source font. The table already has it built in, so you
   don't need to copy it.
 
 ## 3. Play
@@ -67,6 +67,7 @@ for example `C:\Visual Pinball\Tables\AprilAire\`:
 | **Hold Left Shift + tap Right Shift** | switch Easy / Hard, before your first ball reaches the top lanes |
 | **Enter** | pull and release the plunger |
 | **1** | Start. Press it again during player 1's first ball to add players, up to 4. |
+| **V** | next player view: 8 camera angles, any time, even with the ball in play |
 | **5** | insert a coin |
 | **Z / /** (slash) and **Space** | nudge left / right / forward |
 | **Esc** | pause menu, where you can quit |
@@ -89,15 +90,18 @@ The Score View panel needs VPX's **Score View** turned on, which it is by defaul
 disappears, check the Score View setting in VPX, or choose **Classic**. In the tall layout, where the
 Score View sits on screen is VPX's own setting.
 
-### Adjusting the view
+### Changing the view
 
-If the table looks too steep, too flat or off-centre, press **F12** while playing and go to the
-**Point of View** page:
+Press **V** to step through 8 camera views, from almost straight down to just above the flippers.
+The table remembers your choice. They're listed in [How to Play](HOW_TO_PLAY.md#player-views). V does
+nothing in the **Tall** screen shape or on a cabinet, which have their own view.
+
+To fine-tune the camera yourself, press **F12** while playing and go to the **Point of View** page:
 - **Magna-save** keys (**Left/Right Ctrl**) move between lines.
 - **Flipper** keys change the value.
 - **1** saves.
 
-Your view is saved in `AprilAire.ini` next to the table. Delete that file to go back to the default.
+Changes made there are saved in `AprilAire.ini` next to the table. Delete that file to go back to the default.
 
 ---
 
@@ -108,17 +112,20 @@ Your view is saved in `AprilAire.ini` next to the table. Delete that file to go 
 Open the table's script in the VPX editor. Near the top:
 
 ```vb
-Const TEST_MODE = True
+Const TEST_MODE = False
+Const DEBUG_LOG = False
 ```
 
-With `TEST_MODE = True`, keyboard **cheat keys** fake switch hits, so you can try every
+Both are off for normal play. Set `TEST_MODE` to `True` and keyboard **cheat keys** fake switch hits, so you can try every
 feature without a ball. Examples: **K** puts a ball in the IAQ Monitor kicker, **'** puts a ball in
 the UV kicker, **/** picks the next UV Mystery award, **,** ends the ball (and shows the bonus),
 **Backspace** starts a ball search, **F** cycles the music scenes, and **P** prints every feature's
-status. The full list is in the comment block at the top of the script. Each feature prints what
-it's doing to VPX's script debugger window.
+status. The full list is in the comment block at the top of the script.
 
-**Set it to `False` before sharing a build for normal play.** Otherwise a stray key press
+Set `DEBUG_LOG` to `True` as well and each feature prints what it's doing to VPX's script debugger
+window. Real problems, such as a missing part, are always printed.
+
+**Set both back to `False` before sharing a build for normal play.** Otherwise a stray key press
 starts modes.
 
 ### How the script is organised
@@ -137,6 +144,7 @@ states, one place where the state changes, and a state table in the section's he
 - UV, the UV ladder and the UV Mystery
 - Zoning lock and multiball
 - Feature win lights
+- Game events (announces what just happened to the bonus and the phone)
 - Scoring (one lookup table of point values)
 - End-of-ball bonus (the Healthy Air Report)
 - Match
@@ -145,9 +153,17 @@ states, one place where the state changes, and a state table in the section's he
 - Ball search
 - Music, GI moods and attract light shows
 - Screen layout (wide / tall)
+- Player views (the V key)
 - Info panel, and the info panel on FlexDMD (VPX 10.9)
+- Phone toy
 
 Player progress in every feature is saved and restored ball by ball.
+
+**Adding a toy or display:** features don't know who is listening. They announce what happened through
+`GameEvent`, and the end-of-ball bonus and the phone react to it. To add another listener, give it
+its own routine and call it from `GameEvent`. No feature has to change.
+
+**Changing a player view:** each view is one line in `ViewDefine`, in the Player views section.
 
 **The info panel on FlexDMD:** the info panel section decides every page. On VPX 10.9 the
 FlexDMD section draws those pages into the Score View, on top of the table. It's used only when

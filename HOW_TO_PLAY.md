@@ -17,6 +17,7 @@ Keep the air in the house healthy:
 - [Reading the lights](#reading-the-lights)
 - [The info panel](#the-info-panel)
 - [The phone](#the-phone)
+- [Player views](#player-views)
 - [Skill shot and top lanes](#skill-shot-and-top-lanes)
 - [MERV filter levels](#merv-filter-levels)
 - [Air-monitor bumpers and the IAQ Monitor](#air-monitor-bumpers-and-the-iaq-monitor)
@@ -38,7 +39,7 @@ Keep the air in the house healthy:
 
 ## The basics
 
-- **Players and balls:** press **Start** for a 3-ball game. Press Start again during player 1's
+- **Players and balls:** press **Start** (the **1** key on a keyboard) for a 3-ball game. Press Start again during player 1's
   first ball to add players, up to 4 in total. Players take turns ball by ball.
 - **Your progress is yours.** Each player's progress in every feature is kept between their balls.
   If a timed mode is still running when your ball drains, the mode is lost, but the progress you made toward starting it is kept.
@@ -86,7 +87,8 @@ The table uses the same four looks everywhere:
 The panel in the top-right corner (in the middle, in the tall layout) shows **one big message at a
 time**: the thing you most need to know right now. That might be a countdown, the temperature
 during Heat/Cool, a feature you just won, or the bonus count. When nothing else is happening, it
-takes turns showing every shot that is ready, so you can choose.
+takes turns showing every shot that is ready, so you can choose. Between games it shows how to
+start one, how to change the view, and any free games you have won.
 
 There are two ways to draw it, chosen in the in-game menu under **Table Options → Info panel**:
 
@@ -114,6 +116,24 @@ tells you what to shoot; the info panel does that.
 | No game is running | The lock screen |
 
 If two things happen at once, the phone shows the newest one.
+
+## Player views
+
+Press **V** at any time, even with the ball in play, to move to the next of 8 camera views. After
+the last one, V goes back to the first. The table remembers your view for the next time you play.
+
+| # | View | What it's like |
+|---|---|---|
+| 1 | **Classic** | The standard view |
+| 2 | **High** | Looking down more steeply |
+| 3 | **Higher** | Steeper still |
+| 4 | **Overhead** | Almost straight down |
+| 5 | **Long lens** | The Classic angle with less perspective, so the far end looks closer |
+| 6 | **Low** | Closer to standing at the machine |
+| 7 | **Lower** | Lower still |
+| 8 | **Lowest** | Just above the flippers, looking up the table |
+
+V does nothing in the **Tall** screen shape or on a cabinet, which have their own view.
 
 ---
 
