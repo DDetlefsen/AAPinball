@@ -29,6 +29,7 @@ Keep the air in the house healthy:
 - [Zoning lock and multiball](#zoning-lock-and-multiball)
 - [Feature win lights and Wizard](#feature-win-lights-and-wizard)
 - [End-of-ball bonus: the Healthy Air Report](#end-of-ball-bonus-the-healthy-air-report)
+- [High scores](#high-scores)
 - [Match](#match)
 - [Stuck ball](#stuck-ball)
 - [How the features connect](#how-the-features-connect)
@@ -88,7 +89,8 @@ The panel in the top-right corner (in the middle, in the tall layout) shows **on
 time**: the thing you most need to know right now. That might be a countdown, the temperature
 during Heat/Cool, a feature you just won, or the bonus count. When nothing else is happening, it
 takes turns showing every shot that is ready, so you can choose. Between games it shows how to
-start one, how to change the view, and any free games you have won.
+start one, how to change the view, and any free games you have won, taking turns with the
+[high scores](#high-scores).
 
 There are two ways to draw it, chosen in the in-game menu under **Table Options → Info panel**:
 
@@ -112,7 +114,7 @@ tells you what to shoot; the info panel does that.
 | Humidity | The humidity, with TOO DRY |
 | Heat Blast | HEAT BLAST!, for as long as it runs |
 | Something just happened | A full page for 2.5 seconds: a MERV upgrade, a Fresh Air level, a ball lock, all three top lanes lit, a skill shot, a ball save or an extra ball |
-| You won a feature or Heat Blast | A full page for 4 seconds |
+| You won a feature or Heat Blast, or made a high score | A full page for 4 seconds |
 | No game is running | The lock screen |
 
 If two things happen at once, the phone shows the newest one.
@@ -365,9 +367,46 @@ one line at a time, times your **bonus multiplier**:
   UV Mystery), up to **5X**. It goes back to 1X on each new ball.
 - Press a **flipper button** to skip to the total. You never lose points by skipping.
 
+## High scores
+
+The table keeps the **top 5 scores** for **Easy** and another 5 for **Hard**, each with a name and
+the date. Your score goes on the board for the rules you played.
+
+**Entering your name.** After the last ball's bonus, everyone who made a board enters a name, highest
+score first. The panel shows whose turn it is.
+
+| Button | What it does |
+|---|---|
+| **Left / right flipper** | Step back / forward through A–Z and 0–9. Hold it to scroll. |
+| **Start** | Pick the letter |
+
+- A name is **1 to 5** characters. The fifth one finishes it.
+- After your first letter you can also pick **SPC** (a space), **DEL** (delete the last letter) and
+  **END** (finish a shorter name). From A, one step left is END.
+- If you've entered a name before, it's offered first. Press **Start** to keep it, or a flipper to
+  enter a new one.
+- After **30 seconds** without a press, the table saves what you have, or `-----` if that's nothing.
+  The panel counts down the last 10.
+
+**Ties:** the older score stays ahead.
+
+**Seeing the boards.** Between games, the info panel takes turns showing how to start and the two
+boards. The classic panel shows one score at a time. A new table starts with made-up scores to beat,
+which have no date:
+
+| Place | Easy | Hard |
+|---|---|---|
+| 1 | 1,500,000 | 1,000,000 |
+| 2 | 1,000,000 | 750,000 |
+| 3 | 750,000 | 500,000 |
+| 4 | 500,000 | 300,000 |
+| 5 | 250,000 | 150,000 |
+
+To clear both boards, see [Table options](README.md#table-options) in the README.
+
 ## Match
 
-After the last ball of the game, the thermostat on the panel rolls a number from **00 to 90**. Every
+After the last ball of the game and any high score names, the thermostat on the panel rolls a number from **00 to 90**. Every
 player whose score ends in that number wins a **free game**: the knocker fires and the attract panel
 shows **FREE GAMES**. That happens about one game in ten. The free game is used by your next Start.
 Press Start to skip the match; any free game won still counts.
@@ -465,6 +504,7 @@ Holding a flipper button pauses the search, so trapping the ball on a flipper is
 | UV Mystery | UV kicker shot with the target standing | The bar picks an award |
 | Zoning multiball | A lit lock | Lock three balls in the Zoning kicker |
 | Bonus | Your ball drains | Counted automatically; a flipper skips to the total |
+| High scores | Your final score makes the top 5 for Easy or Hard | Flippers choose a letter, Start picks it |
 | Match | Game over | Last two digits of your score match the number |
 | Wizard | All six win lights | 1,000,000 bonus (full mode coming later) |
 
