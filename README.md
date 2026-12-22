@@ -20,14 +20,25 @@ every feature runs on its own, and the lights and the info panel always show wha
 
 ## 1. Download and install Visual Pinball X
 
-1. Go to the official releases page: **https://github.com/vpinball/vpinball/releases**
-2. Pick the newest release for your computer. 10.9 builds may still be marked "Pre-release"; 10.8.x is the last stable one.
-3. Under **Assets**, download the file for your system. On Windows its name looks like
-   `VPinballX-10.x.x-…-Release-win-x64.zip`.
-   Skip any file with **Debug** in its name.
-4. Unzip it into a folder of its own, for example `C:\Visual Pinball\`.
-5. Start VPX once to make sure it runs. On first launch, Windows may ask
-   to install a Microsoft runtime. Let it.
+Go to the official releases page: **https://github.com/vpinball/vpinball/releases**
+
+**VPX 10.9 (recommended).** Pick the newest 10.9 release. As of December 22, 2026 that is the
+**10.9.0 Release Candidate**, which GitHub still marks "Pre-release". Under **Assets**, download the file for your system:
+
+| System | File name ends in | Then |
+|---|---|---|
+| Windows | `windows-x64-Release.zip` | Unzip it into a folder of its own, for example `C:\Visual Pinball\` |
+| Mac, Apple silicon | `macos-arm64-Release.dmg` | Open it and drag VPX to Applications |
+| Mac, Intel | `macos-x64-Release.dmg` | Open it and drag VPX to Applications |
+| Linux | `linux-x64-Release.tar.gz` | Unpack it into a folder of its own |
+| iPhone, iPad, Android | | Install **Visual Pinball** from the App Store or Google Play |
+
+On Windows, skip the files with **Legacy** in their name. They're for people who still want the old Windows editor.
+
+**VPX 10.8 (the last stable release).** On that release's page, Windows players can download
+`VPX8setup.exe`, the installer. The table plays the same, with the classic info panel.
+
+Start VPX once to make sure it runs before you add the table.
 
 ## 2. Get the table
 
@@ -39,24 +50,29 @@ for example `C:\Visual Pinball\Tables\AprilAire\`:
 | `AprilAire.vpx` | the table: playfield, toys, lights, sounds, music and the script with all the rules | always |
 | `AprilAire.nix` | the Score View layout: one smooth 640 × 400 screen for the info panel | VPX 10.9 |
 | `AprilAire.FlexDMD/` | the info panel's font, Poppins Bold, as bitmap fonts (`poppins16` … `poppins64`, a `.fnt` and a `.png` each) | VPX 10.9 |
+| `medias/` | the round AprilAire picture for the table menu, `(Wheel) AprilAire.png` | optional, VPX 10.9 |
 
 **Keep them side by side, with these exact names.** The table looks for `AprilAire.FlexDMD/` and
-`AprilAire.nix` next to `AprilAire.vpx`.
+`AprilAire.nix` next to `AprilAire.vpx`, and VPX's table menu looks for `medias/` there.
 
 - If the font folder is missing, the table doesn't crash: it falls back to the classic info panel.
   The script log says why, on a line starting with `INFO PANEL:`.
-- Copy the **whole folder**, not just the `.vpx`. Importing only the table (for example on iPad)
-  also gives you the classic panel.
+- If `medias/` is missing, the table menu shows a plain blue circle with the table's name. Nothing else changes.
+- Copy **everything in the list**, not just the `.vpx`. Importing only the table (for example on iPad)
+  also gives you the classic panel. For a phone or tablet, put the files in a folder, zip it, change
+  `.zip` to `.vpxz`, and import that one file.
 - `images/Poppins-Bold.ttf` in this repository is the source font. The table already has it built in, so you
   don't need to copy it.
 
 ## 3. Play
 
-1. Start VPX.
-2. **File → Open**, and choose `AprilAire.vpx`.
-3. Press **F5**, or click **Play**.
-4. Press **5** to add a coin, then **1** to start a game.
-5. Before your first ball reaches the top lanes, **hold the left flipper and tap the right one** to
+1. Start VPX and open the table:
+   - **VPX 10.9** opens on its table menu. The first time, set **Settings → Frontend Settings → Table
+     Folders** to the folder you keep your tables in. Then use the flipper keys to move to
+     **AprilAire** and press **Enter**. If a menu opens, choose to play the table.
+   - **VPX 10.8** on Windows opens on its editor. Choose **File → Open**, pick `AprilAire.vpx`, and press **F5**.
+2. Press **5** to add a coin, then **1** to start a game.
+3. Before your first ball reaches the top lanes, **hold the left flipper and tap the right one** to
    switch between **Easy** and **Hard**.
 
 ### Default controls
@@ -73,7 +89,7 @@ for example `C:\Visual Pinball\Tables\AprilAire\`:
 | **Esc** | pause menu, where you can quit |
 | **F12** | the in-game menu: table options and the camera ("point of view") |
 
-You can change any key in VPX under **Preferences → Keys**.
+You can change any key: on VPX 10.9 press **F12** and open **Input Settings**; on 10.8 use **Preferences → Keys** in the editor.
 
 ### Table options
 
