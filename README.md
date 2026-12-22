@@ -63,10 +63,10 @@ for example `C:\Visual Pinball\Tables\AprilAire\`:
 
 | Key | Action |
 |---|---|
-| **Left / Right Shift** | left / right flipper. Tapping them also shifts lit lanes. |
+| **Left / Right Shift** | left / right flipper. Tapping them also shifts lit lanes, and chooses letters for a high score name. |
 | **Hold Left Shift + tap Right Shift** | switch Easy / Hard, before your first ball reaches the top lanes |
 | **Enter** | pull and release the plunger |
-| **1** | Start. Press it again during player 1's first ball to add players, up to 4. |
+| **1** | Start. Press it again during player 1's first ball to add players, up to 4. It also picks each letter of a high score name. |
 | **V** | next player view: 8 camera angles, any time, even with the ball in play |
 | **5** | insert a coin |
 | **Z / /** (slash) and **Space** | nudge left / right / forward |
@@ -83,12 +83,24 @@ Press **F12** while playing and open the **Table Options** page:
 |---|---|
 | **Screen shape** | **Wide** (a computer screen) or **Tall** (an iPad or phone held upright) |
 | **Info panel** | **Score View (on top of the table)** or **Classic (under the glass)**. Only shown on VPX 10.9 with the font folder in place. |
+| **High scores** | **Keep** or **Clear when this menu closes**, which puts both boards back to their starting scores. To clear them again later, set it back to **Keep** and close the menu first. |
 
 VPX remembers your choices for this table.
 
 The Score View panel needs VPX's **Score View** turned on, which it is by default. If the panel
 disappears, check the Score View setting in VPX, or choose **Classic**. In the tall layout, where the
 Score View sits on screen is VPX's own setting.
+
+### High scores
+
+The table keeps a top 5 for Easy and a top 5 for Hard. [How to Play](HOW_TO_PLAY.md#high-scores)
+explains how to enter a name.
+
+VPX saves them in `user/VPReg.ini`, next to the table you're playing, along with your free games and
+player view:
+- **Updating the table:** replace the table files but keep the `user` folder, and your scores stay.
+- **Sharing the table:** leave the `user` folder out, or your scores go with it.
+- **Two copies of the table** in different folders keep separate scores.
 
 ### Changing the view
 
@@ -126,7 +138,7 @@ Set `DEBUG_LOG` to `True` as well and each feature prints what it's doing to VPX
 window. Real problems, such as a missing part, are always printed.
 
 **Set both back to `False` before sharing a build for normal play.** Otherwise a stray key press
-starts modes.
+starts modes. Scores made in test mode are never kept on the high score boards.
 
 ### How the script is organised
 
@@ -144,10 +156,11 @@ states, one place where the state changes, and a state table in the section's he
 - UV, the UV ladder and the UV Mystery
 - Zoning lock and multiball
 - Feature win lights
-- Game events (announces what just happened to the bonus and the phone)
+- Game events (tells the bonus and the phone what just happened)
 - Scoring (one lookup table of point values)
 - End-of-ball bonus (the Healthy Air Report)
 - Match
+- High scores (the boards and name entry)
 - Game flow (1–4 players, 3 balls)
 - Ball save and auto-plunger
 - Ball search
@@ -162,6 +175,9 @@ Player progress in every feature is saved and restored ball by ball.
 **Adding a toy or display:** features don't know who is listening. They announce what happened through
 `GameEvent`, and the end-of-ball bonus and the phone react to it. To add another listener, give it
 its own routine and call it from `GameEvent`. No feature has to change.
+
+**Changing the starting high scores:** they're in `HighScoreSeeds`, in the High scores section. They only
+show on a table with no saved scores, or after the boards are cleared.
 
 **Changing a player view:** each view is one line in `ViewDefine`, in the Player views section.
 
