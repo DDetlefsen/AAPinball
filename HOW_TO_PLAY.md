@@ -16,6 +16,7 @@ Keep the air in the house healthy:
 - [Easy or Hard](#easy-or-hard)
 - [Reading the lights](#reading-the-lights)
 - [The info panel](#the-info-panel)
+- [The phone](#the-phone)
 - [Skill shot and top lanes](#skill-shot-and-top-lanes)
 - [MERV filter levels](#merv-filter-levels)
 - [Air-monitor bumpers and the IAQ Monitor](#air-monitor-bumpers-and-the-iaq-monitor)
@@ -96,6 +97,23 @@ There are two ways to draw it, chosen in the in-game menu under **Table Options 
 
 **Table Options → Screen shape** switches between **Wide** (a computer screen) and **Tall** (an
 iPad or phone held upright).
+
+## The phone
+
+The phone on the upper-left plastic shows how the house is doing and what just happened. It never
+tells you what to shoot; the info panel does that.
+
+| When | The phone shows |
+|---|---|
+| Nothing special is happening | The **air quality**: the **best** of the three bumpers. It reads **Unhealthy** only when all three are, which on Hard means the IAQ Monitor is ready to shoot |
+| Heat/Cool | The temperature, with TOO HOT or TOO COLD |
+| Humidity | The humidity, with TOO DRY |
+| Heat Blast | HEAT BLAST!, for as long as it runs |
+| Something just happened | A full page for 2.5 seconds: a MERV upgrade, a Fresh Air level, a ball lock, all three top lanes lit, a skill shot, a ball save or an extra ball |
+| You won a feature or Heat Blast | A full page for 4 seconds |
+| No game is running | The lock screen |
+
+If two things happen at once, the phone shows the newest one.
 
 ---
 
