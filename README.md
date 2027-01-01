@@ -1,6 +1,6 @@
 # AprilAire Pinball
 
-An original, indoor-air-quality-themed pinball table for **Visual Pinball X (VPX)**.
+An original, indoor-air-quality-themed pinball table for **computers, virtual pinball cabinets and phones**.
 Keep the air in the house healthy: upgrade the furnace filter, clean up the air-quality
 readings, hit the perfect temperature and humidity, and blast germs with UV light.
 
@@ -11,20 +11,32 @@ every feature runs on its own, and the lights and the info panel always show wha
 
 ---
 
-## What you need
+## Two ways to play
 
-- **Visual Pinball X 10.8** or newer, on Windows, macOS, Linux or iPad.
-- **VPX 10.9 or newer is recommended.** It draws the info panel on top of the table, using
-  VPX's built-in FlexDMD plugin. On 10.8 the table plays the same, with the classic info panel.
-- Nothing else. This is an original table, so it needs **no ROMs and no VPinMAME**. It comes with its own
-  backglass and short videos, which are both optional.
+The table needs a free app to run it. **Pick the app for your device, then the zip that goes with it:**
 
-## 1. Download and install Visual Pinball X
+| You're playing on | 1. Get this app | 2. Download this zip | Steps |
+|---|---|---|---|
+| 🖥️ **A computer or virtual pinball cabinet** | **[Visual Pinball X](https://github.com/vpinball/vpinball/releases)** (VPX), for Windows, Mac and Linux | **[AprilAire-for-VPX.zip](AprilAire-for-VPX.zip)** | [Computer or cabinet](#on-a-computer-or-cabinet-visual-pinball-x) |
+| 📱 **A phone** | **Pocket Pinball**, for [Android](https://play.google.com/store/apps/details?id=com.retroeki.pinball) and [iPhone (beta)](https://testflight.apple.com/join/52nqPjmv) | **[AprilAire-for-Pocket-Pinball.zip](AprilAire-for-Pocket-Pinball.zip)** | [Phone](#on-a-phone-pocket-pinball) |
 
-Go to the official releases page: **https://github.com/vpinball/vpinball/releases**
+You only need one app and one zip. To play on both, get both pairs.
 
-**VPX 10.9 (recommended).** Pick the newest 10.9 release. As of December 22, 2026 that is the
-**10.9.0 Release Candidate**, which GitHub still marks "Pre-release". Under **Assets**, download the file for your system:
+**To download a zip,** click its name above, then the **Download raw file** button (the down arrow) on the page that opens.
+
+It's the same game with the same rules either way. Only the screen layout and controls differ. This is an original table,
+so it needs **no ROMs and no VPinMAME**.
+
+---
+
+## On a computer or cabinet: Visual Pinball X
+
+### 1. Install the app
+
+Go to VPX's official releases page: **https://github.com/vpinball/vpinball/releases**
+
+**VPX 10.9 is recommended.** Pick the newest 10.9 release. As of January 1, 2027 that is **10.9.0 Release Candidate 5**,
+which GitHub still marks "Pre-release". Under **Assets**, download the file for your system:
 
 | System | File name ends in | Then |
 |---|---|---|
@@ -32,52 +44,20 @@ Go to the official releases page: **https://github.com/vpinball/vpinball/release
 | Mac, Apple silicon | `macos-arm64-Release.dmg` | Open it and drag VPX to Applications |
 | Mac, Intel | `macos-x64-Release.dmg` | Open it and drag VPX to Applications |
 | Linux | `linux-x64-Release.tar.gz` | Unpack it into a folder of its own |
-| iPhone, iPad, Android | | Install **Visual Pinball** from the App Store or Google Play |
 
 On Windows, skip the files with **Legacy** in their name. They're for people who still want the old Windows editor.
 
-**VPX 10.8 (the last stable release).** On that release's page, Windows players can download
-`VPX8setup.exe`, the installer. The table plays the same, with the classic info panel.
+**VPX 10.8, the last stable release, also works** on Windows. The table plays the same there, but it shows a classic info
+panel instead of the newer one, and has no videos.
 
 Start VPX once to make sure it runs before you add the table.
 
-## 2. Get the table
+### 2. Add the table
 
-There are two downloads. Click the one you need, then click the **Download raw file** button (the down arrow) on the page that opens.
+Unzip **[AprilAire-for-VPX.zip](AprilAire-for-VPX.zip)** into the folder you keep your tables in. You get one `AprilAire` folder
+with everything in place, for example `C:\Visual Pinball\Tables\AprilAire\`. Keep the files together, with the names they have.
 
-| Your system | Download |
-|---|---|
-| Windows, Mac or Linux | **[AprilAire-for-VPX.zip](AprilAire-for-VPX.zip)** |
-| The **Pocket Pinball** app | **[AprilAire-for-Pocket-Pinball.zip](AprilAire-for-Pocket-Pinball.zip)** |
-| The **Visual Pinball** app on iPhone, iPad or Android | The Pocket Pinball zip, with `.zip` changed to `.vpxz` |
-
-**On a computer:** unzip it into the folder you keep your tables in. You get one `AprilAire` folder with everything in place,
-for example `C:\Visual Pinball\Tables\AprilAire\`.
-
-**In Pocket Pinball:** share the zip into the app. Don't unzip it. If the app shows a plain cover, press and hold it and choose
-**Add Own Image** to use a picture of your own.
-
-**To update the table,** unzip the new version over the old folder, and replace the files. Keep the `user` folder that VPX made there: it holds
-your high scores. On a Mac, Finder replaces whole folders, so open the new `AprilAire` folder and copy **what's inside it** into the old one.
-
-### What's in the computer zip
-
-| File | What it is | Needed |
-|---|---|---|
-| `AprilAire.vpx` | the table: playfield, toys, lights, sounds, music and the script with all the rules | always |
-| `AprilAire.nix` | the Score View layout: one smooth 640 × 400 screen for the info panel and the scores | VPX 10.9 |
-| `AprilAire.FlexDMD/` | the info panel's font, Poppins Bold, as bitmap fonts | VPX 10.9 |
-| `AprilAire.directb2s` | the backglass: the Healthy Air System shield and a lamp for each of the six features | optional |
-| `pupvideos/` | a PuP-Pack: 17 short videos for the game's big moments | optional, VPX 10.9 |
-| `medias/` | the round AprilAire picture for the table menu | optional, VPX 10.9 |
-
-**Keep them together, with these exact names.** The table still plays without the optional ones. If the font folder is missing, it
-uses the classic info panel, and the script log says why, on a line starting with `INFO PANEL:`.
-
-The phone zip has no backglass file or video files, because the phone layout has both built into the table. Its `pupvideos/` folder
-is almost empty on purpose: without it, Pocket Pinball reports it as missing.
-
-## 3. Play
+### 3. Play
 
 1. Start VPX and open the table:
    - **VPX 10.9** opens on its table menu. The first time, set **Settings → Frontend Settings → Table
@@ -87,6 +67,66 @@ is almost empty on purpose: without it, Pocket Pinball reports it as missing.
 2. Press **5** to add a coin, then **1** to start a game.
 3. Before your first ball reaches the top lanes, **hold the left flipper and tap the right one** to
    switch between **Easy** and **Hard**.
+
+**On a cabinet,** VPX's own settings decide which screen shows the playfield, the [backglass](#the-backglass) and the info panel.
+
+### Updating
+
+Unzip the new version over the old folder, and replace the files. Keep the `user` folder that VPX made there: it holds
+your high scores. On a Mac, Finder replaces whole folders, so open the new `AprilAire` folder and copy **what's inside it** into the old one.
+
+---
+
+## On a phone: Pocket Pinball
+
+### 1. Install the app
+
+- **Android:** get **[Pocket Pinball from Google Play](https://play.google.com/store/apps/details?id=com.retroeki.pinball)**. It needs Android 13 or later.
+- **iPhone:** the app is a beta, so you get it through TestFlight, Apple's free app for trying beta versions:
+  1. Install **TestFlight** from the App Store.
+  2. On your iPhone, open **[the Pocket Pinball beta link](https://testflight.apple.com/join/52nqPjmv)** and follow the steps to install it.
+
+  Don't search the App Store for it: the "Pocket Pinball" there is a different game. If the beta is full or closed, check
+  **[pocketpinball.com](https://pocketpinball.com/)** for news.
+
+### 2. Add the table
+
+**Don't unzip [AprilAire-for-Pocket-Pinball.zip](AprilAire-for-Pocket-Pinball.zip).** Share the whole zip into the app:
+
+- **Android:** in your files app, touch and hold the zip, tap **Share**, and choose **Pocket Pinball**.
+- **iPhone:** in **Files**, touch and hold the zip, tap **Share**, and choose **Pocket Pinball**. Just tapping the zip unzips it instead.
+
+If Pocket Pinball isn't in the list of apps, tap **More**.
+
+### 3. Play
+
+Open **AprilAire** from your collection, with the phone upright. You play by touching parts of the screen:
+
+| Touch | Action |
+|---|---|
+| **Top left** | add a coin |
+| **Bottom left** | start a game |
+| **Bottom right** | launch the ball |
+| **Lower left / lower right corner** | left / right flipper |
+| **Top right** | the app's menu |
+
+To see every touch area on the screen, open the app's menu and choose **Controls → Show Touch Layout**.
+
+To switch between **Easy** and **Hard**, hold the left flipper and tap the right one before your first ball reaches the top lanes.
+
+**What looks different on a phone:** a backglass stands at the back of the table, and its screen shows the scores, the
+messages and the videos. The view is fixed, so there's no V key.
+
+**The cover:** the app shows a plain cover for this table. To use a picture of your own, press and hold the cover and choose **Add Own Image**.
+
+### Updating
+
+Delete AprilAire from the app, then share the new zip into it. You may need to add your cover picture again, and your high scores
+may be deleted with the old table.
+
+---
+
+## Computer and cabinet settings
 
 ### Default controls
 
@@ -121,8 +161,7 @@ disappears, check the Score View setting in VPX, or choose **Classic**. In the t
 Score View sits on screen is VPX's own setting.
 
 **Where the scores are:** in a strip along the bottom of the Score View panel. With the **Classic** panel
-they're in boxes at the top left, below the backglass if there is one. On a phone, the scores and messages
-are both on the screen in the built-in backglass.
+they're in boxes at the top left, below the backglass if there is one.
 
 ### The backglass
 
@@ -155,11 +194,7 @@ own, so the table's music and effects carry on. [How to Play](HOW_TO_PLAY.md#the
 - **If no videos play,** check that the folder is next to the table, and that the PinUP and Score View settings are
   turned on in VPX.
 
-On a phone, the **Phone** layout shows the same videos on its built-in backglass. They're flipbooks: pictures stored
-inside the table and shown 10 a second. Pocket Pinball can only play video files in its own score window, which covers
-the backglass, so the phone layout doesn't use the `.mp4` files.
-
-The videos have been tested on a Mac with VPX 10.9, on one screen, and on a phone in Pocket Pinball.
+The videos have been tested on a Mac with VPX 10.9, on one screen, and on an iPhone in Pocket Pinball.
 
 ### High scores
 
@@ -169,7 +204,7 @@ explains how to enter a name.
 VPX saves them in `user/VPReg.ini`, next to the table you're playing, along with your free games and
 player view:
 - **Updating the table:** replace the table files but keep the `user` folder, and your scores stay.
-- **Sharing the table:** leave the `user` folder out, or your scores go with it.
+- **Sharing the table:** send people the zip from this page, or leave the `user` folder out, or your scores go with it.
 - **Two copies of the table** in different folders keep separate scores.
 
 ### Changing the view
@@ -189,6 +224,23 @@ If you also keep a [backglass position](#the-backglass) in it, delete only the c
 ---
 
 ## For table builders
+
+### What's in the zips
+
+| File | What it is | Computer zip | Phone zip |
+|---|---|---|---|
+| `AprilAire.vpx` | the table: playfield, toys, lights, sounds, music and the script with all the rules | ✓ | ✓ the same file |
+| `AprilAire.nix` | the Score View layout: one smooth 640 × 400 screen for the info panel and the scores | ✓ | ✓ |
+| `AprilAire.FlexDMD/` | the info panel's font, Poppins Bold, as bitmap fonts | ✓ | ✓ |
+| `medias/` | the round AprilAire picture for VPX's table menu | ✓ | ✓ |
+| `AprilAire.directb2s` | the backglass: the Healthy Air System shield and a lamp for each of the six features | ✓ | no: the phone layout has its own, built into the table |
+| `pupvideos/` | a PuP-Pack: 17 short videos for the game's big moments | ✓ | the folder without its `.mp4` files |
+
+- **If a file is missing on a computer,** the table still plays. Without the font folder it uses the classic info panel, and the
+  script log says why, on a line starting with `INFO PANEL:`.
+- **The phone's `pupvideos/` folder is almost empty on purpose.** Without the folder, Pocket Pinball reports it as missing.
+- **Why phones don't use the `.mp4` files:** Pocket Pinball only played them in its own score window, which covers the built-in
+  backglass. The phone layout shows flipbooks instead: pictures stored inside the table and shown 10 a second.
 
 ### Test mode and cheat keys
 
