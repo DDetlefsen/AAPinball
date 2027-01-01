@@ -16,11 +16,13 @@ Keep the air in the house healthy:
 - [Easy or Hard](#easy-or-hard)
 - [Reading the lights](#reading-the-lights)
 - [The info panel](#the-info-panel)
+- [The backglass](#the-backglass)
+- [The videos](#the-videos)
 - [The phone](#the-phone)
 - [Player views](#player-views)
 - [Skill shot and top lanes](#skill-shot-and-top-lanes)
 - [MERV filter levels](#merv-filter-levels)
-- [Air-monitor bumpers and the IAQ Monitor](#air-monitor-bumpers-and-the-iaq-monitor)
+- [IAQ Monitor bumpers and the Vent](#iaq-monitor-bumpers-and-the-vent)
 - [Thermostat / Humidifier spinner](#thermostat--humidifier-spinner)
 - [Heat/Cool mode](#heatcool-mode)
 - [Humidity mode](#humidity-mode)
@@ -44,12 +46,13 @@ Keep the air in the house healthy:
   first ball to add players, up to 4 in total. Players take turns ball by ball.
 - **Your progress is yours.** Each player's progress in every feature is kept between their balls.
   If a timed mode is still running when your ball drains, the mode is lost, but the progress you made toward starting it is kept.
-- **Ball save:** the red **Shoot Again** light comes on as soon as each new ball is served. The clock
+- **Progressive Recovery (ball save):** the red **Shoot Again** light comes on as soon as each new ball is served. The clock
   starts when the ball reaches the top lanes: **20 seconds on Easy, 10 on Hard**. The light flickers out
   over the last 3 seconds. Drain while it's lit, even before you reach the top lanes, and the ball is shot back into play
-  automatically, once per ball.
+  automatically, once per ball. It's named after the thermostat feature that starts heating or cooling early, so the
+  house is ready on time. Here, it turns back time for your ball.
 - **Extra ball:** the UV Mystery can give you one per game. You shoot again before the next player.
-- **Kickers build suspense.** The UV, IAQ Monitor and Zoning kickers hold the ball for a moment
+- **Kickers build suspense.** The UV, Vent and Zoning kickers hold the ball for a moment
   before they reveal what happened and kick it back out. Wait for it.
 
 ## Easy or Hard
@@ -62,7 +65,7 @@ multi-player game, each player picks their own.
 | Feature | Easy | Hard |
 |---|---|---|
 | MERV | Pollutants captured at one level carry over to the next | Every level starts its pollutants over |
-| Bumpers / IAQ Monitor | One hit per reading; any kicker shot clears a level | 1, 3, 5 hits per reading; the kicker counts only when all bumpers are Unhealthy |
+| IAQ Monitor bumpers / Vent | One hit per reading; any Vent shot clears a level | 1, 3, 5 hits per reading; the Vent counts only when all bumpers are Unhealthy |
 | Heat/Cool | Any 4 of the 6 targets, no clock | All 6 targets in 30 seconds |
 | Humidity | No clock | No clock, but a blue target dries out every 6 seconds |
 | Heat/Cool and Humidity, ball lost during the mode | 2 of the 3 loops are kept | Loops start over |
@@ -85,22 +88,73 @@ The table uses the same four looks everywhere:
 
 ## The info panel
 
-The panel in the top-right corner (in the middle, in the tall layout) shows **one big message at a
+The panel in the top-right corner (in the middle, in the tall and phone layouts) shows **one big message at a
 time**: the thing you most need to know right now. That might be a countdown, the temperature
 during Heat/Cool, a feature you just won, or the bonus count. When nothing else is happening, it
 takes turns showing every shot that is ready, so you can choose. Between games it shows how to
 start one, how to change the view, and any free games you have won, taking turns with the
 [high scores](#high-scores).
 
-There are two ways to draw it, chosen in the in-game menu under **Table Options → Info panel**:
+**The scores** run along the bottom of the panel. The player whose turn it is has a gold score.
+
+| Players | Scores |
+|---|---|
+| 1 | One large score in the middle |
+| 2 | Two large scores, side by side |
+| 3 or 4 | Small columns labeled P1 to P4 |
+
+The strip steps aside for the high score boards, and stays hidden until someone has played.
+
+On a computer or tablet there are two ways to draw the panel, chosen in the in-game menu under **Table Options → Info panel**:
 
 | Choice | Looks |
 |---|---|
-| **Score View (on top of the table)** | The default on **VPX 10.9 or newer**. The panel is drawn on top of the table, pictures and all. |
-| **Classic (under the glass)** | The panel's text sits on top, its pictures under the table. Always used on VPX 10.8, and when the panel's font files are missing. |
+| **Score View (on top of the table)** | The default on **VPX 10.9 or newer**. The panel is drawn on top of the table, scores, pictures and all. |
+| **Classic (under the glass)** | The panel's text sits on top, its pictures under the table, and the scores are in boxes at the top left. Always used on VPX 10.8, and when the panel's font files are missing. |
 
-**Table Options → Screen shape** switches between **Wide** (a computer screen) and **Tall** (an
-iPad or phone held upright).
+**Table Options → Screen layout** is normally **Automatic**, which picks the layout from your screen's shape.
+You can also choose one yourself:
+- **Wide (computer)**
+- **Tall (tablet upright)**
+- **Phone (upright)**, where the messages and scores are on a screen in a backglass that stands at the back of the table.
+
+## The backglass
+
+On a computer, VPX can show a separate backglass, with the Healthy Air System shield and a lamp for each
+of the six features. It's a quick way to see what you have won and what is left.
+
+| When | The backglass shows |
+|---|---|
+| You win a feature | Its lamp blinks with the shield, then stays lit for the rest of your game |
+| Heat Blast or multiball | The shield blinks |
+| You have won all six features | Every lamp and the shield stay lit |
+| No game is running | The lamps light up in turn, and the shield glows on and off |
+
+In a multi-player game, it shows the wins of the player whose turn it is. The backglass is optional, and
+the table plays the same without it. [The README](README.md#the-backglass) explains how to set it up.
+The backglass in the phone layout has no lamps.
+
+## The videos
+
+At the big moments, a short video plays over the info panel on a computer with VPX 10.9, or on the built-in
+backglass in the phone layout. The game never stops for one. The score stays along the bottom, and the messages come back when the video ends. If a video starts
+something, it finishes with a gold bar that tells you **what to do next**.
+
+| When | The video | What to do next |
+|---|---|---|
+| All three top lanes lit, or a lock lit some other way | A house lights up its three zones | SHOOT THE ZONING KICKER |
+| All three bumpers reach Unhealthy | A room fills with bad air: hairspray, burnt bacon or a crowd, picked at random | SHOOT THE VENT |
+| Heat Blast starts | The furnace goes to full power. The seconds left show beside your score. | HIT THE FLASHING TARGET |
+| You win Zoning, or start multiball again | Zones or steel balls | KEEP TWO BALLS ALIVE |
+| You win one of the other five features | A cartoon of that feature at work | |
+| You win Heat Blast | The thermostat jumps 3 degrees | |
+| You have won all six features | The six icons gather around the shield | |
+| Skill shot | A gold star | |
+| Progressive Recovery saves your ball | A clock winds backwards, and the ball comes back | |
+| A new high score | A trophy. Press a flipper or Start to go straight to entering your name. | ENTER YOUR NAME |
+
+If two things happen close together, the bigger moment keeps the screen. The videos are optional on a
+computer, and built into the phone layout. [The README](README.md#the-videos) explains how to set them up.
 
 ## The phone
 
@@ -109,7 +163,7 @@ tells you what to shoot; the info panel does that.
 
 | When | The phone shows |
 |---|---|
-| Nothing special is happening | The **air quality**: the **best** of the three bumpers. It reads **Unhealthy** only when all three are, which on Hard means the IAQ Monitor is ready to shoot |
+| Nothing special is happening | The **air quality**: the **best** of the three bumpers. It reads **Unhealthy** only when all three are, which means the Vent is ready to shoot |
 | Heat/Cool | The temperature, with TOO HOT or TOO COLD |
 | Humidity | The humidity, with TOO DRY |
 | Heat Blast | HEAT BLAST!, for as long as it runs |
@@ -135,7 +189,7 @@ the last one, V goes back to the first. The table remembers your view for the ne
 | 7 | **Lower** | Lower still |
 | 8 | **Lowest** | Just above the flippers, looking up the table |
 
-V does nothing in the **Tall** screen shape or on a cabinet, which have their own view.
+V does nothing in the **Tall** and **Phone** layouts or on a cabinet, which have their own view.
 
 ---
 
@@ -172,12 +226,13 @@ Upgrade the furnace filter from MERV 10 all the way to MERV 16 by capturing ever
 
 Earning MERV 16 lights the **Clean Air** win light, and every MERV light stays lit.
 
-## Air-monitor bumpers and the IAQ Monitor
+## IAQ Monitor bumpers and the Vent
 
-Push all three air-monitor bumpers to **Unhealthy**, then shoot the **IAQ Monitor** to clean the air.
+The three jet bumpers are **IAQ Monitors**: they measure the air. The **Vent** is the kicker that cleans it.
+Push all three monitors to **Unhealthy**, then shoot the **Vent** to clean the air.
 Do it five times.
 
-**The bumpers.** Each jet bumper is a Healthy Air Monitor. Its ring and lit word show its reading,
+**The bumpers.** Each jet bumper is an IAQ Monitor. Its ring and lit word show its reading,
 and every hit flashes the ring, the word and a pool of light on the floor. Readings only get worse:
 
 | Reading | Ring | Hits to the next reading (Hard) | Easy |
@@ -187,15 +242,15 @@ and every hit flashes the ring, the word and a pool of light on the floor. Readi
 | Concerning | Orange | 5 | 1 |
 | Unhealthy | Red | stays Unhealthy | |
 
-**The IAQ Monitor.**
-1. Five IAQ Monitor lights track your level. The current level's light glows at half brightness.
+**The Vent.**
+1. Five Vent lights track your level. The current level's light glows at half brightness.
 2. When all three bumpers read Unhealthy, they flash an alarm and the current level light **blinks**.
-3. Shoot the ball into the **IAQ Monitor kicker**. After a moment of suspense, fresh air blows
+3. Shoot the ball into the **Vent**. After a moment of suspense, fresh air blows
    through: the level light turns solid, the ball is kicked back out, and all three bumpers reset to Good for the next level.
-4. After level 5 the lights celebrate, you earn the **Fresh Air** win light, and the IAQ Monitor starts again at level 1.
+4. After level 5 the lights celebrate, you earn the **Fresh Air** win light, and the Vent starts again at level 1.
 
-**On Hard**, shooting the kicker before it's ready just gives the ball back. **On Easy**, every
-kicker shot clears the level.
+**On Hard**, shooting the Vent before it's ready just gives the ball back. **On Easy**, every
+Vent shot clears the level.
 
 ## Thermostat / Humidifier spinner
 
@@ -336,7 +391,7 @@ until you win its feature, then flashes and **stays lit for the rest of the game
 | Win light | How to earn it |
 |---|---|
 | Clean Air | Earn MERV 16 |
-| Fresh Air | Complete IAQ Monitor level 5 |
+| Fresh Air | Complete Vent level 5 |
 | Zoning | Start Zoning multiball |
 | Hot/Cold | Win Heat/Cool |
 | Humidification | Win Humidity |
@@ -354,7 +409,7 @@ one line at a time, times your **bonus multiplier**:
 |---|---|---|
 | Skill Shot Bonus | each skill shot | 10,000 |
 | Clean Air Bonus | each pollutant captured | 2,000 |
-| Fresh Air Bonus | each IAQ Monitor level cleared | 15,000 |
+| Fresh Air Bonus | each Vent level cleared | 15,000 |
 | Sanitized Air Bonus | each UV stage finished (a UV win counts as one) | 10,000 |
 | Zoning Bonus | each ball locked | 15,000 |
 | Comfort Bonus | each ramp loop | 5,000 |
@@ -450,11 +505,11 @@ Holding a flipper button pauses the search, so trapping the ball on a flipper is
 | Pollutant icon captured | 5,000 |
 | MERV 10 / 13 / 13C / 16 earned | 25,000 / 50,000 / 75,000 / 100,000 |
 | All MERV levels (Clean Air) | 250,000 |
-| **Bumpers and IAQ Monitor** | |
+| **IAQ Monitor bumpers and Vent** | |
 | Bumper hit | 100 |
 | A bumper's reading gets worse | 2,500 |
 | All bumpers Unhealthy | 10,000 |
-| IAQ Monitor level complete | 50,000 × the level number |
+| Vent level complete | 50,000 × the level number |
 | Level 5 complete (Fresh Air) | 250,000 |
 | **Heat/Cool and Humidity** | |
 | Ramp loop | 5,000 |
@@ -494,8 +549,8 @@ Holding a flipper button pauses the search, so trapping the ball on a flipper is
 | Skill shot | New ball served | Plunge into the blinking top lane |
 | Top lanes | Always on | Light all three: Zoning lock + bonus multiplier |
 | MERV levels | Always on | MAC hits capture icons; the top-left re-entry lane earns the level |
-| Air-monitor bumpers | Always on | All three reach Unhealthy |
-| IAQ Monitor | All bumpers Unhealthy (Easy: any time) | Shoot the IAQ Monitor kicker, five levels |
+| IAQ Monitor bumpers | Always on | All three reach Unhealthy |
+| Vent | All bumpers Unhealthy (Easy: any time) | Shoot the Vent, five levels |
 | Thermostat / Humidifier | Always on | Spin the spinner to choose the mode |
 | Heat/Cool | Three ramp loops on Thermostat | Turn targets green: 4 on Easy, all 6 in 30 s on Hard |
 | Humidity | Three ramp loops on Humidifier | Mist all six targets blue |
